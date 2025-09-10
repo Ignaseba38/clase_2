@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="./index.html">Inicio</a> </li>
+                <li><a href="./Articulos.html">Articulos</a> </li>
+                <li><a href="./contacto.html">contacto</a> </li>
+            </ul>
+        </nav>
+     </header>
+    <main>
+    <h1>Contacto</h1>
+    <form action="https://formsubmit.co/your@email.com" method="POST">
+     <label for="nombre">Nombre:</label>
+     <br>
+     <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" title="Ingrese su nombre">
+     <br>
+     <input type="email" id="email" name="email" placeholder="Ingrese su correo electrónico" title="Ingrese su correo electrónico">
+     <br>
+     <input type= "email" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" id="email2" name="email2" placeholder="Confirme su correo electrónico" title="Confirme su correo electrónico">
+     <br>
+     <label for="archivo">Archivo:</label>
+     <input type="file" name="archivo" id="archivo" title="Seleccione un archivo">
+     <br>
+     <label for="hora">Hora:</label>
+     <input type="time" name="hora" id="hora" title="Seleccione la hora" placeholder="Seleccione la hora">
+     <br>
+     <label for="fecha">Fecha:</label>
+     <input type="date" name="fecha" id="fecha" title="Seleccione la fecha" placeholder="Seleccione la fecha">
+     <br>
+     <label for="cantidad">Cantidad:</label>
+     <input type="number" name="cantidad" id="cantidad" title="Ingrese una cantidad" placeholder="Ingrese una cantidad">
+     <br>
+     <label for="busqueda">Buscar:</label>
+     <input type="search" name="busqueda" id="busqueda" title="Ingrese su búsqueda" placeholder="Ingrese su búsqueda">
+     <br>
+     <label for="aceptar">Aceptar términos:</label>
+     <input type="checkbox" name="aceptar" id="aceptar" title="Aceptar términos">
+     <br>
+     <label>Masculino :<input type="radio" name="genero" checked></label>
+     <label>Femenino :<input type="radio" name="genero"></label>
+     <label>Otros :<input type="radio" name="genero"></label>
+     <br>
+     <label for="opciones">Opciones:</label>
+     <select name="opciones" id="opciones" title="Seleccione una opción">
+        <option value="">Seleccione una opción</option>
+        <option value="opcion1">Opción 1</option>
+        <option value="opcion2">Opción 2</option>
+        <option value="opcion3">Opción 3</option>
+     </select>
+    
+     <button type="submit" >Enviar</button>
+   </form>
+   </main>
+</body>
+</html>
